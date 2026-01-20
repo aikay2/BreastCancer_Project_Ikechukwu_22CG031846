@@ -1,0 +1,6 @@
+Name: Ikechukwu Cos-Anyikwa
+Matric Number: 22CG031846
+Machine Learning Algorithm Used: Support Vector Machine (SVM)
+Model Persistence Method Used: Pickle
+Live URL: https://your-app-name.onrender.com
+GitHub Repository Link: https://github.com/yourusername/BreastCancer_Project_Ikechukwu_22CG031846
